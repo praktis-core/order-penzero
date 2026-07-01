@@ -785,7 +785,7 @@
       const e = document.getElementById('orderEmail').value.trim();
       const q = parseInt(document.getElementById('orderQty').value) || 1;
       if (!n) { alert('⚠️ Isi nama dulu.'); return; }
-      const t = '📋 DETAIL PESANAN PENZERO AI\n\n👤 ' + n + '\n📱 ' + w + (e ? '\n📧 ' + e : '') + '\n📦 ' + q + ' lisensi\n💰 Rp ' + (PRICE * q).toLocaleString('id-ID') + '\n\n💳 Rekening: BCA 1234567890 a.n. [Nama Kamu]';
+      const t = '📋 DETAIL PESANAN PENZERO AI\n\n👤 ' + n + '\n📱 ' + w + (e ? '\n📧 ' + e : '') + '\n📦 ' + q + ' lisensi\n💰 Rp ' + (PRICE * q).toLocaleString('id-ID') + '\n\n💳 Rekening: BCA 1250065490 a.n. [Irfak Khoirunnas]';
       navigator.clipboard.writeText(t).then(() => alert('✅ Detail pesanan disalin! Simpan sebagai cadangan kalau WA bermasalah.')).catch(() => alert('❌ Gagal menyalin. Catat manual ya.'));
     }
     function checkoutWA() {
